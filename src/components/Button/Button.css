@@ -1,0 +1,133 @@
+/* Base button styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px; /* space between icon and text */
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  padding: 12px 20px;
+  font-size: 14px;
+  user-select: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+/* Primary Button - Gradient */
+.btn.primary {
+  background: linear-gradient(90deg, #10b981, #14b8a6);
+  color: #ffffff;
+}
+
+.btn.primary:hover {
+  background: linear-gradient(90deg, #059669, #0f766e);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.btn.primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Secondary Button - Outline */
+.btn.secondary {
+  background: transparent;
+  border: 2px solid #10b981;
+  color: #10b981;
+}
+
+.btn.secondary:hover {
+  background: #10b981;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.btn.secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Icon Button - can include icon + text */
+.btn.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 14px;
+}
+
+.btn.icon:hover {
+  background: #e2e8f0;
+  transform: translateY(-1px);
+}
+
+/* Icon-only (circular) */
+.btn.icon-only {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  justify-content: center;
+}
+
+/* Text Button - minimal */
+.btn.text {
+  background: transparent;
+  color: #10b981;
+  padding: 8px 12px;
+  font-weight: 500;
+  box-shadow: none;
+}
+
+.btn.text:hover {
+  text-decoration: underline;
+  transform: translateY(-1px);
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  .btn.primary {
+    background: linear-gradient(90deg, #10b981, #14b8a6);
+    color: #ffffff;
+  }
+
+  .btn.primary:hover {
+    background: linear-gradient(90deg, #059669, #0f766e);
+  }
+
+  .btn.secondary {
+    border-color: #10b981;
+    color: #10b981;
+  }
+
+  .btn.secondary:hover {
+    background: #10b981;
+    color: #ffffff;
+  }
+
+  .btn.icon {
+    background: #334155;
+    color: #f1f5f9;
+  }
+
+  .btn.icon:hover {
+    background: #475569;
+  }
+
+  .btn.text {
+    color: #10b981;
+  }
+
+  .btn.text:hover {
+    color: #059669;
+  }
+}

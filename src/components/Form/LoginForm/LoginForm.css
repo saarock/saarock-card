@@ -1,0 +1,135 @@
+/* LoginForm.css */
+
+
+/* Form wrapper */
+.lf-form-wrapper {
+  width: 100%;
+  max-width: 28rem; /* max-w-md */
+  padding: 1.5rem; /* p-6 */
+  background-color: #ffffff; /* light mode */
+  border-radius: 1rem; /* rounded-xl */
+  box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1); /* shadow-lg */
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem; /* space-y-5 */
+}
+
+@media (prefers-color-scheme: dark) {
+  .lf-form-wrapper {
+    background-color: #1e293b; /* slate-800 */
+  }
+}
+
+/* Form group (label + input) */
+.lf-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; /* space-y-2 */
+}
+
+/* Labels */
+.lf-form-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #475569; /* slate-700 */
+}
+
+@media (prefers-color-scheme: dark) {
+  .lf-form-label {
+    color: #e2e8f0; /* slate-200 */
+  }
+}
+
+/* Input wrapper for icons */
+.lf-input-wrapper {
+  position: relative;
+}
+
+/* Input icons */
+.lf-input-icon {
+  position: absolute;
+  left: 0.75rem; /* left-3 */
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #94a3b8; /* slate-400 */
+}
+
+/* Toggle password button */
+.lf-toggle-password-btn {
+  position: absolute;
+  right: 0.75rem;
+  top: 16%;
+  /* transform: translateY(-50%); */
+  color: #94a3b8;
+  transition: color 0.2s;
+}
+
+.lf-toggle-password-btn:hover {
+  color: #475569;
+}
+
+.lf-eye-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+/* Error box */
+.lf-error-box {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #fecaca; /* red-200 */
+  background-color: #fef2f2; /* red-50 */
+}
+
+@media (prefers-color-scheme: dark) {
+  .lf-error-box {
+    border-color: #991b1b;
+    background-color: rgba(220,38,38,0.125);
+  }
+}
+
+.lf-error-text {
+  color: #b91c1c; /* red-700 */
+  font-size: 0.875rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .lf-error-text {
+    color: #fca5a5; /* red-400 */
+  }
+}
+
+/* Forgot password */
+.lf-forgot-password {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Social buttons */
+.lf-social-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.lf-social-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-right: 0.5rem;
+}
+
+/* Register section */
+.lf-register-section {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #475569; /* slate-700 */
+}
+
+@media (prefers-color-scheme: dark) {
+  .lf-register-section {
+    color: #e2e8f0; /* slate-300 */
+  }
+}
