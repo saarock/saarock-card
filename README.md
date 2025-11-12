@@ -26,16 +26,16 @@ It features a clean UI, modern design, and full TypeScript support, making it ea
 2. Copy the `dist/` folder into your project.
 3. Import the components in your React project:
 
-\`\`\`tsx
+```tsx
 import { LoginForm, RegisterForm, ForgetPassword } from "./dist/index.es.js";
 import "./dist/index.css";
-\`\`\`
+```
 
 ### Using source code
-\`\`\`bash
+```bash
 npm install
 npm run dev
-\`\`\`
+```
 
 ---
 
@@ -43,7 +43,7 @@ npm run dev
 
 ### Example `App.tsx` for demo
 
-\`\`\`tsx
+```tsx
 import { useState } from "react";
 import { LoginForm, RegisterForm, ForgetPassword } from "./dist/index.es.js";
 import "./dist/index.css";
@@ -93,7 +93,7 @@ const App = () => {
 };
 
 export default App;
-\`\`\`
+```
 
 ---
 
@@ -143,10 +143,10 @@ export default App;
 - Copy the `demo/` folder to see a full working example.
 - Run the demo with:
 
-\`\`\`bash
+```bash
 npm install
 npm run dev
-\`\`\`
+```
 
 ---
 
